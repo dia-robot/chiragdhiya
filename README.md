@@ -1,2 +1,1 @@
-# chiragdhiya
-2nd repo
+earth aint flayt 
